@@ -4,10 +4,12 @@ Kundenwebsite auf Basis von `website-starter-template`. Die Entwicklungsumgebung
 (Design-Skills, Impeccable-Agents, Hooks) ist projektübergreifend und bleibt unverändert; was
 für den einzelnen Kunden gilt, steht im Abschnitt **Projekt** und im Kundenbriefing.
 
-## Projekt (pro Kunde ausfüllen)
+## Projekt
 
-- Kunde / Website: `[PLATZHALTER]`
-- Stack und Build: `[PLATZHALTER – z. B. statisches HTML, Astro, Next.js (Static Export)]`
+- Kunde / Website: Habekost Immobilien, https://www.habekost-immobilien.de (Bestand: Wix)
+- Stand: Konzeptphase. **Keine Implementierung vor ausdrücklicher Freigabe einer Designrichtung.**
+  Analyse, drei Richtungen und Empfehlung: `docs/konzept.md`
+- Stack und Build: Astro, statische Ausgabe (noch nicht angelegt)
 - Befehle: Build `[PLATZHALTER]` → Ausgabe `[PLATZHALTER, z. B. dist/]` · Vorschau `[PLATZHALTER]`
 - Konfiguration und Inhalte: `[PLATZHALTER – z. B. site.config.mjs]`
 - Design-Tokens: `[PLATZHALTER – z. B. src/styles/tokens.css]`
@@ -62,7 +64,18 @@ Standardempfehlungen der Skills – auch vor den Hausregeln von `design-taste-fr
 
 Projektspezifische Vorgaben (pro Kunde ergänzen):
 
-- `[PLATZHALTER – Gestaltungsrichtung, Farbwelt, Typografie, Seitenaufbau, Ausschlüsse]`
+- Minimalistischer, ruhiger Onepager im Sinn einer digitalen Unternehmensbroschüre, keine
+  Maklerwebsite. Eine zusammenhängende Komposition statt aneinandergereihter Standardsektionen.
+- Logo unverändert; Farben Schwarz `#191919`, Weiß und Grauskala. Keine Buntfarbe ergänzen.
+- Keine Anlehnung an HT Projektbau oder die Habekost Holding, keine Erwähnung der Zugehörigkeit.
+- Weitgehend ohne Bilder. Nur eigene Wohnungsfotos und die Visualisierung Groß Lafferde (als
+  Visualisierung gekennzeichnet). Keine Stockfotos, keine generierten Immobilien. Die
+  Stand-in-Fotos und Mindestbildmengen von `design-taste-frontend` gelten hier nicht.
+- Reduzierte Geschäftstätigkeit nie erwähnen, aber auch keine Aktivität suggerieren. Ankauf nur
+  nennen, nicht bewerben.
+- Nicht vorgesehen: Immobilienbörse, Mitarbeiterprofile, Referenzgalerie, CMS, externe
+  Schnittstellen, aggressive Kontaktaufforderungen, umfangreiche Leistungsbeschreibungen.
+- Gestaltungsrichtung und Typografie: `[PLATZHALTER – nach Freigabe eintragen]`
 
 Gilt für jedes Projekt:
 
