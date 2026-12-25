@@ -1,0 +1,8 @@
+#!/bin/sh
+# Chrome/Chromium-Wrapper für die Prüfskripte von design-taste-frontend.
+# In Cloud-Containern läuft Claude als root; Chrome startet dort nur mit --no-sandbox.
+for c in "${CHROME_BIN:-}" /opt/pw-browsers/chromium /usr/bin/chromium /usr/bin/chromium-browser /usr/bin/google-chrome; do
+  [ -n "$c" ] && [ -x "$c" ] && exec "$c" --no-sandbox "$@"
+done
+echo "chrome wrapper: kein Chrome/Chromium gefunden" >&2
+exit 127

@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+
+# Lokale Claude-Einstellungen (persönlich, nicht teilen)
+.claude/settings.local.json
+
+# Laufzeitdaten der Design-Skills
+.impeccable/config.local.json
+.taste-skill/
+**/.taste-skill/
