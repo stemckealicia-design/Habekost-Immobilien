@@ -201,7 +201,7 @@ Fensterprojektionen, Grundrissgrafiken oder Leporello. Ausgangspunkt sind zwei e
 - **Farbe aus den Fotos:** Wandweiß `#F7F3ED`, Putz `#ECE4D8`, Linien `#D9CEBF`, Dielenbraun
   `#80582F` (nur Linkunterstreichung), Text `#24201C`, Nebentext `#695F55`. Logo unverändert.
 - **Schrift:** Source Serif 4 (Überschriften, Vorstellung, Telefon), Hanken Grotesk (Übriges).
-- **Bilder:** Fotos in natürlichen Farben, nur beschnitten. Bad ohne WC und Waschtisch. Die
+- **Bilder:** Fotos in natürlichen Farben, nur beschnitten. Bad auf Fenster und Wanne beschnitten. Die
   Visualisierung ist aufgehellt, leicht entsättigt, beschnitten und gekennzeichnet.
 - **Übergang:** Der Grund wird zum Kontakt hin allmählich wärmer, ohne Kante.
 - **Geprüft:** 320 bis 1920 px ohne Überlauf; Textkontrast mindestens 4,9:1. Der Impeccable-Hinweis
