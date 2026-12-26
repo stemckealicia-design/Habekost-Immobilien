@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Entwurf</title><style>
+@import url("https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,300..500&family=Hanken+Grotesk:wght@400;500&display=block");
+:root{--bg:#f7f3ed;--sand:#ece4d8;--line:#d9cebf;--ink:#24201c;--soft:#695f55;--wood:#80582f;--m:clamp(24px,4.445vw,96px)}
+*{box-sizing:border-box;margin:0;padding:0}html{overflow-x:clip}body{background:var(--bg);color:var(--ink);font:400 18px/1.6 "Hanken Grotesk",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;width:100%}h1,h2,.lead,.tel{font-family:"Source Serif 4",serif;font-weight:360;text-wrap:balance}p{text-wrap:pretty}a{color:inherit;text-underline-offset:.3em;text-decoration-thickness:1px;text-decoration-color:var(--wood)}
+.sans h1,.sans h2,.sans .lead,.sans .tel{font-family:"Hanken Grotesk",sans-serif;font-weight:400;letter-spacing:-.025em}
+.w{padding-inline:var(--m)}.g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:32px}
+header{display:flex;justify-content:space-between;align-items:center;padding-block:28px 26px}header img{width:132px}nav{display:flex;gap:40px;font-size:17px}nav a{text-decoration:none;padding:8px 0}
+.hero{height:clamp(520px,min(42.5vw,76vh),900px);object-fit:cover;object-position:50% 51%}
+.top{padding-top:36px;padding-bottom:40px}h1{font-size:clamp(44px,3.95vw,68px);line-height:1.12;letter-spacing:-.02em}
+.about{padding-top:104px;align-items:start}.lead{grid-column:1/8}dl{grid-column:1/8;align-self:end}.lead{font-size:clamp(28px,2.36vw,40px);line-height:1.36;letter-spacing:-.01em;max-width:22em}
+.bad{grid-column:9/13;grid-row:1/3}figcaption{font-size:15px;line-height:1.45;color:var(--soft);margin-top:14px}.about{grid-template-rows:auto 1fr}
+dl{margin-top:72px}dl div{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));column-gap:32px;padding-block:22px 24px;border-top:1px solid var(--line)}dt{grid-column:1/4;font-weight:500}dd{grid-column:4/8;color:var(--soft)}
+.pro{position:relative;z-index:1;margin-top:152px;padding-block:0;align-items:end;padding-inline:var(--m)}.pro figure{grid-column:1/8;margin-left:calc(-1*var(--m))}.pro figure img{aspect-ratio:1.5;object-fit:cover}.pro .tx{grid-column:9/13;padding-left:0}
+h2{font-size:clamp(34px,2.78vw,48px);line-height:1.16;letter-spacing:-.015em}.pro p{margin-top:20px;color:var(--soft)}.pro small{display:block;font-size:15px;margin-top:20px;color:var(--soft)}
+.end{margin-top:-120px;background:linear-gradient(var(--bg),var(--sand) 420px);padding-top:288px;padding-bottom:44px}.end h2{grid-column:1/6}.end .c{grid-column:6/9}.end .ad{grid-column:10/13;color:var(--soft)}
+.tel{font-size:32px;line-height:1.2;text-decoration:none;display:block;margin-bottom:14px;white-space:nowrap}.ad{padding-top:7px}
+.leg{margin-top:112px;align-items:end;font-size:16px}.leg img{width:132px}.leg .l{grid-column:1/6}.leg .r{grid-column:10/13;display:flex;gap:28px}
+@media(max-width:1200px){.c a{white-space:nowrap}.end .c{grid-column:5/10}}@media(max-width:1000px){.hero{height:68vw}.g{column-gap:24px}.lead,dl{grid-column:1/8}.bad{grid-column:8/13}dl div{display:block}dd{margin-top:4px}.pro figure{grid-column:1/8}.pro .tx{grid-column:8/13}.end h2{grid-column:1/4}.end .c{grid-column:4/9}.end .ad{grid-column:9/13}.leg .r{grid-column:9/13}.lead{font-size:26px}}
+@media(max-width:700px){body{font-size:17px}.g{display:block}header{padding-block:18px 16px}header img{width:112px}nav a:not(:last-child){display:none}
+.hero{height:min(118vw,520px);object-position:24% 50%}.top{padding:30px var(--m) 0}h1{font-size:min(8.75vw,38px);line-height:1.16}h1 span{display:block}
+.about{padding-top:64px}.lead{font-size:min(6.4vw,25px);line-height:1.38}dl{margin-top:44px}dl div{padding-block:18px 20px}
+.about{display:flex!important;flex-direction:column;align-items:stretch}.about .lead{order:1}.bad{order:2;width:76%;margin:44px calc(-1*var(--m)) 0 auto}.about dl{order:3;align-self:stretch}
+.pro{margin-top:88px;padding:0}.pro figure{margin:0}.bad figcaption{padding-right:var(--m)}.pro figure img{aspect-ratio:1.25}.pro .tx{padding:28px var(--m) 0}h2{font-size:32px}.pro p{margin-top:14px}
+.end{margin-top:-60px;padding-top:156px;padding-bottom:32px}.end .c{margin-top:28px}.end .ad{margin-top:20px;padding:0}.tel{font-size:31px}.leg{margin-top:72px}.leg img{width:112px}.leg .r{margin-top:28px}.c a,.leg a{padding-block:8px;display:inline-block}.c .tel{display:block;margin-bottom:4px}}
+</style></head><body class="">
+<header class="w"><img src="lb.png" alt="Habekost Immobilien"><nav><a href="#u">Unternehmen</a><a href="#g">Groß Lafferde</a><a href="#k">Kontakt</a></nav></header>
+<img class="hero" src="raum.jpg" alt="Heller, leerer Wohnraum mit Holzdielen und zwei Fenstern mit gebogener Laibung">
+<div class="w top"><h1><span>Wohnungen und Häuser</span> <span>in Braunschweig</span> <span>und der Region</span></h1></div>
+<section class="w g about" id="u"><p class="lead">Habekost Immobilien ist ein Immobilienunternehmen aus Braunschweig. Wir vermitteln Immobilien aus eigenem Bestand und entwickeln eigene Projekte.</p>
+<dl><div><dt>Eigene Immobilien</dt><dd>Wohnungen und Häuser aus unserem Bestand, zur Miete und zum Kauf.</dd></div><div><dt>Eigene Projekte</dt><dd>Neubau in der Region, wie in Groß Lafferde.</dd></div><div><dt>Ankauf</dt><dd>Zum Unternehmen gehört auch der Ankauf von Immobilien.</dd></div></dl>
+<figure class="bad"><img src="bad.jpg" alt="Schmales, hell gefliestes Bad mit Wanne am Fenster"><figcaption>Einblicke in Wohnungen aus unserem Bestand</figcaption></figure></section>
+<section class="g pro" id="g"><figure><img src="gl2.jpg" alt="Visualisierung der Reihenhäuser in Groß Lafferde"></figure><div class="tx"><h2>Drei Reihenhäuser in Groß Lafferde</h2><p>Ein eigenes Neubauprojekt. Fragen dazu beantworten wir gern persönlich.</p><small>Bild: Visualisierung</small></div></section>
+<section class="end" id="k"><div class="w g"><h2>Kontakt</h2><div class="c"><a class="tel" href="tel:+4953142879070">0531 42879070</a><a href="mailto:info@habekost-immobilien.de">info@habekost-immobilien.de</a></div><p class="ad">Göttingstraße 27<br>38106 Braunschweig</p></div>
+<footer class="w g leg"><div class="l"><img src="lb.png" alt=""></div><div class="r"><a href="#">Impressum</a><a href="#">Datenschutz</a></div></footer></section></body></html>

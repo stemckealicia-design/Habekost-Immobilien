@@ -1,7 +1,7 @@
 # Konzept: Website Habekost Immobilien
 
-Stand: Konzeptphase. A bis C wurden nicht freigegeben; Entwurf D (Abschnitt 9) wartet auf
-Rückmeldung. Produktfakten stehen in `PRODUCT.md`.
+Stand: Konzeptphase. A bis D wurden verworfen. Maßgeblich ist der Neustart in Abschnitt 10;
+er wartet auf Freigabe. Produktfakten stehen in `PRODUCT.md`.
 
 ## 1. Analyse der bestehenden Website
 
@@ -186,3 +186,25 @@ Textblöcke und Elemente, die nur ein Konzept bebildern.
   1920 px. Die vollständige Prüfung (Kontrast, Tastatur, Taste-Skripte) folgt mit der Umsetzung.
 - **Zu bestätigen:** Der Satz „Wer bei uns mietet oder kauft, spricht direkt mit dem Eigentümer“
   ist aus dem Briefing abgeleitet (Vermittlung nur eigener Immobilien).
+
+## 10. Neustart (maßgeblich)
+
+![Desktop](konzept/entwurf-neustart/desktop.jpg)
+
+Statische Skizze, Bilder und Ansichten: `konzept/entwurf-neustart/`. Kein Produktionscode.
+
+Rückmeldung: A bis D sind zu experimentell und zu konstruiert. Keine Metapher, keine
+Fensterprojektionen, Grundrissgrafiken oder Leporello. Ausgangspunkt sind zwei eigene Fotos.
+
+- **Aufbau:** Wohnraum über die volle Breite, Überschrift in einer Zeile darunter, Unternehmen mit
+  drei Tätigkeiten und Badfoto, Groß Lafferde, Kontakt. Badfoto und Projekttext teilen eine Achse.
+- **Farbe aus den Fotos:** Wandweiß `#F7F3ED`, Putz `#ECE4D8`, Linien `#D9CEBF`, Dielenbraun
+  `#80582F` (nur Linkunterstreichung), Text `#24201C`, Nebentext `#695F55`. Logo unverändert.
+- **Schrift:** Source Serif 4 (Überschriften, Vorstellung, Telefon), Hanken Grotesk (Übriges).
+- **Bilder:** Fotos in natürlichen Farben, nur beschnitten. Bad ohne WC und Waschtisch. Die
+  Visualisierung ist aufgehellt, leicht entsättigt, beschnitten und gekennzeichnet.
+- **Übergang:** Der Grund wird zum Kontakt hin allmählich wärmer, ohne Kante.
+- **Geprüft:** 320 bis 1920 px ohne Überlauf; Textkontrast mindestens 4,9:1. Der Impeccable-Hinweis
+  „cream-palette“ ist durch das Briefing begründet, „cramped-padding“ betrifft Trennlinien.
+- **Offen:** Originalfotos (geliefert 1290 px breit, für große Bildschirme zu klein), Projektstand
+  und Bildrechte Groß Lafferde, Logo als Vektordatei.
