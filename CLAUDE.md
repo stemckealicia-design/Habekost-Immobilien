@@ -8,7 +8,7 @@ für den einzelnen Kunden gilt, steht im Abschnitt **Projekt** und im Kundenbrie
 
 - Kunde / Website: Habekost Immobilien, https://www.habekost-immobilien.de (Bestand: Wix)
 - Stand: Konzeptphase. **Keine Implementierung vor ausdrücklicher Freigabe einer Designrichtung.**
-  Analyse, drei Richtungen und Empfehlung: `docs/konzept.md`
+  Analyse, Richtungen A bis C (nicht freigegeben) und Entwurf D: `docs/konzept.md`
 - Stack und Build: Astro, statische Ausgabe (noch nicht angelegt)
 - Befehle: Build `[PLATZHALTER]` → Ausgabe `[PLATZHALTER, z. B. dist/]` · Vorschau `[PLATZHALTER]`
 - Konfiguration und Inhalte: `[PLATZHALTER – z. B. site.config.mjs]`

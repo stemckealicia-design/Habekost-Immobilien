@@ -1,6 +1,7 @@
 # Konzept: Website Habekost Immobilien
 
-Stand: Konzeptphase, wartet auf Freigabe einer Richtung. Produktfakten stehen in `PRODUCT.md`.
+Stand: Konzeptphase. A bis C wurden nicht freigegeben; Entwurf D (Abschnitt 9) wartet auf
+Rückmeldung. Produktfakten stehen in `PRODUCT.md`.
 
 ## 1. Analyse der bestehenden Website
 
@@ -159,3 +160,29 @@ Vor der Veröffentlichung nötig:
 - Der Taste-Skill diente als Qualitätsmaßstab. Seine Vorgaben zu Fotomengen, Leihbildern und
   Farbauslosung sind durch das Briefing überstimmt.
 - Schriften (alle SIL Open Font License) werden bei der Umsetzung lokal ausgeliefert.
+
+## 9. Entwurf D (nach Rückmeldung zu A bis C)
+
+![Desktop, heutiges Material](konzept/d-ohne-wohnungsfotos-desktop.jpg)
+
+Weitere Fassungen in `konzept/`: mit zwei Wohnungsfotos und ganz ohne Bilder, je Desktop und mobil.
+
+Rückmeldung: Aus A bleiben fließende Komposition, Ruhe und der leise Bezug zu Architektur und Logo,
+aus C Serifentypografie, Freiflächen und redaktionelle Anmutung. Zu vermeiden sind große
+Fenstersilhouetten, Grundrisslinien, harte Farbwechsel, überlange Großsätze, willkürliche
+Textblöcke und Elemente, die nur ein Konzept bebildern.
+
+- **Typografie:** Baskervville (Überschriften, Telefonnummer) und Figtree (Text, Navigation). Im
+  Vergleich von acht Serifen lag Baskervville dem Schriftzug des Logos am nächsten. Grade auf
+  Desktop: 80, 56, 48, 30, 21, 18 px; mobil 45, 34, 27, 19, 17 px.
+- **Raster:** 12 Spalten, zwei Achsen. Überschriften ab Spalte 1, Texte ab Spalte 8 (Tablet 7).
+- **Farbe:** Verlauf von `#F7F5F1` bis `#E2DCD3` ohne Kante, Schrift `#1D1B19`, Nebentext
+  `#625C55`. Das Logo bleibt in seiner gelieferten Fassung.
+- **Licht:** Zwei weiche Streifen, nur im oberen Teil. Sie können ohne Verlust entfallen.
+- **Bilder:** Visualisierung warm-monochrom, auf die Fassade beschnitten. Zwei Plätze für
+  Wohnungsfotos (4:5 und 3:2), die ohne Bild einfach Freifläche sind.
+- **Mobil:** Eine Achse, eigene Umbrüche, Bilder laufen rechts bis zum Rand.
+- **Geprüft:** Impeccable-Detektor ohne Befund, kein Überlauf bei 320, 390, 820, 1024, 1440 und
+  1920 px. Die vollständige Prüfung (Kontrast, Tastatur, Taste-Skripte) folgt mit der Umsetzung.
+- **Zu bestätigen:** Der Satz „Wer bei uns mietet oder kauft, spricht direkt mit dem Eigentümer“
+  ist aus dem Briefing abgeleitet (Vermittlung nur eigener Immobilien).
